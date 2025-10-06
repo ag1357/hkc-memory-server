@@ -1,0 +1,5 @@
+UCMF (Ultra-Compact Memory Format)
+Fields: id|t|who|what|why|whn|whr|tags|c
+t ∈ {P,Proj,pref,int,rel,goal,note,Σ}
+whn = YYYYMMDD or YYYYMMDDTHHMM; '-' for unknown
+c = confidence 0..1

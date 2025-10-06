@@ -1,0 +1,6 @@
+mcp
+fastmcp
+aiofiles
+langchain-huggingface
+sentence-transformers
+numpy

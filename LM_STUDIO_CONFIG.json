@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hkc-memory": {
+      "command": "C:\\path\\to\\your\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\your\\hkc-memory-server\\hkc_memory_server.py"
+      ],
+      "env": {
+        "VIRTUAL_ENV": "C:\\path\\to\\your\\.venv"
+      }
+    }
+  }
+}

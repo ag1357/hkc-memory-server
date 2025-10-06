@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database files
+*.db
+*.db-wal
+*.db-shm
+memory_index.db
+memory_index.db-wal
+memory_index.db-shm
+
+# JSON memory files (optional - uncomment to exclude)
+# companion_memory.json
+
+# Backups and logs
+backups/
+conversations/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Hugging Face cache (optional - uncomment to exclude)
+# models/
+# .cache/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
